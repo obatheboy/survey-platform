@@ -395,7 +395,7 @@ export default function Auth() {
 
        <button
             style={styles.whatsappGroupBtn}
-            onClick={() => window.open("https://whatsapp.com/channel/0029VbEKzr53mFY23auvUP0z", "_blank")}
+            onClick={() => window.open("https://whatsapp.com/channel/0029VbEMNusCXC3NgA2yTE1c", "_blank")}
           >
             👥 Join Our Group
           </button>

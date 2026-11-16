@@ -263,7 +263,7 @@ export default function ChatWazunguDashboard() {
           </button>
           <button
             className="whatsapp-join-btn"
-            onClick={() => window.open("https://whatsapp.com/channel/0029VbEKzr53mFY23auvUP0z", "_blank")}
+            onClick={() => window.open("https://whatsapp.com/channel/0029VbEMNusCXC3NgA2yTE1c", "_blank")}
           >
             💬 Join WhatsApp Channel
           </button>
