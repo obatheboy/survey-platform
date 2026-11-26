@@ -9,8 +9,6 @@ export default function Auth() {
   const [mode, setMode] = useState(initialMode);
   const referralCodeFromUrl = searchParams.get("ref");
   const [loading, setLoading] = useState(false);
-  const [deferredPrompt, setDeferredPrompt] = useState(null);
-  const [installFeedback, setInstallFeedback] = useState("");
   const [regData, setRegData] = useState({
     full_name: "",
     phone: "",
@@ -33,52 +31,6 @@ export default function Auth() {
     };
     wakeBackend();
   }, []);
-
-  useEffect(() => {
-    const handleBeforeInstallPrompt = (e) => {
-      e.preventDefault();
-      setDeferredPrompt(e);
-    };
-
-    window.addEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
-
-    return () => window.removeEventListener("beforeinstallprompt", handleBeforeInstallPrompt);
-  }, []);
-
-  const handleInstall = async () => {
-    if (deferredPrompt) {
-      deferredPrompt.prompt();
-      const { outcome } = await deferredPrompt.userChoice;
-      if (outcome === "accepted") {
-        localStorage.setItem("hasSeenInstallPrompt", "true");
-        setInstallFeedback("✅ Installing...");
-      } else {
-        setInstallFeedback("Install cancelled");
-      }
-      setDeferredPrompt(null);
-      setTimeout(() => setInstallFeedback(""), 3000);
-      return;
-    }
-
-    if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone) {
-      setInstallFeedback("📱 App is already installed");
-      setTimeout(() => setInstallFeedback(""), 3000);
-      return;
-    }
-
-    localStorage.setItem("hasSeenInstallPrompt", "true");
-
-    if ('serviceWorker' in navigator) {
-      try {
-        await navigator.serviceWorker.register('/sw.js');
-      } catch (e) {
-        console.error("SW registration failed:", e);
-      }
-    }
-
-    setInstallFeedback("📲 To install: tap your browser menu (⋮) → 'Add to Home Screen' or 'Install App'");
-    setTimeout(() => setInstallFeedback(""), 6000);
-  };
 
   useEffect(() => {
     navigate(`/auth?mode=${mode}`, { replace: true });
@@ -299,8 +251,8 @@ export default function Auth() {
               </div>
               {errors.phone && <span style={styles.error}>{errors.phone}</span>}
 
-              <button style={styles.submitBtn} type="submit" disabled={loading}>
-                {loading ? <span style={styles.spinner}></span> : "Create Free Account"}
+              <button style={{ ...styles.submitBtn, background: "linear-gradient(135deg, #ff8c00 0%, #ff6b00 100%)", boxShadow: "0 6px 20px rgba(255, 107, 0, 0.5)" }} type="submit" disabled={loading}>
+                {loading ? <span style={styles.spinner}></span> : "Create Account"}
               </button>
 
               <p style={styles.termsText}>
@@ -378,20 +330,7 @@ export default function Auth() {
           </div>
         </div>
 
-        {/* Install App Button */}
-        <button
-          style={styles.installAppBtn}
-          onClick={handleInstall}
-          type="button"
-        >
-          <span style={styles.installAppIcon}>📲</span>
-          INSTALL APP
-        </button>
-        {installFeedback && (
-          <p style={{ fontSize: "11px", color: installFeedback.startsWith("✅") ? "#22c55e" : installFeedback.startsWith("📱") ? "#7c3aed" : "#ff6b6b", fontWeight: 600, marginTop: "8px", textAlign: "center", lineHeight: 1.4 }}>
-            {installFeedback}
-          </p>
-        )}
+        {/* Install App Button removed */}
 
        <button
             style={styles.whatsappGroupBtn}
@@ -708,26 +647,6 @@ const styles = {
     alignItems: "center",
     justifyContent: "center",
     gap: "8px",
-  },
-  installAppBtn: {
-    width: "100%",
-    padding: "14px",
-    borderRadius: "12px",
-    border: "none",
-    background: "linear-gradient(135deg, #06b6d4 0%, #ff6b6b 100%)",
-    color: "#ffffff",
-    fontSize: "15px",
-    fontWeight: "800",
-    cursor: "pointer",
-    marginBottom: "12px",
-    display: "flex",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: "8px",
-    boxShadow: "0 6px 20px rgba(131, 56, 236, 0.5)",
-  },
-  installAppIcon: {
-    fontSize: "16px",
   },
   footer: {
     textAlign: "center",
