@@ -244,6 +244,7 @@ export default function BottomNavigation({ user }) {
               key={item.id}
               onClick={() => handleNav(item)}
               aria-label={item.label}
+              className={`bottom-nav-item${isYellow ? ' nav-yellow' : ''}${active ? ' active' : ''}`}
               style={{
                 ...getButtonStyle(active, isYellow),
                 animationDelay: `${index * 50}ms`,
@@ -251,7 +252,7 @@ export default function BottomNavigation({ user }) {
                 animation: `fadeInUp 0.4s ease-out ${index * 50}ms forwards`,
               }}
             >
-              <span style={{
+              <span className="bottom-nav-icon" style={{
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -262,7 +263,7 @@ export default function BottomNavigation({ user }) {
               }}>
                 {active ? item.activeIcon : item.icon}
               </span>
-              <span style={{
+              <span className="bottom-nav-label" style={{
                 fontSize: '10px',
                 fontWeight: 800,
                 textTransform: 'uppercase',

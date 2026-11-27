@@ -129,6 +129,34 @@
   opacity: 1;
 }
 
+/* Yellow highlight items (Home, Surveys, Affiliate) — dark pill + bright yellow text */
+.bottom-nav-item.nav-yellow {
+  background: rgba(124, 58, 237, 0.9) !important;
+  color: #facc15 !important;
+}
+
+.bottom-nav-item.nav-yellow.active {
+  background: #5b21b6 !important;
+  border: 2px solid #facc15 !important;
+}
+
+.bottom-nav-item.nav-yellow .bottom-nav-icon {
+  color: #facc15 !important;
+}
+
+.bottom-nav-item.nav-yellow .bottom-nav-label {
+  color: #facc15 !important;
+  opacity: 1;
+}
+
+.bottom-nav-item.nav-yellow::before {
+  background: linear-gradient(90deg, #fde047, #facc15);
+}
+
+.bottom-nav-item.nav-yellow .bottom-nav-indicator {
+  background: #facc15;
+}
+
 /* Safe area for notched devices */
 @supports (padding-bottom: env(safe-area-inset-bottom)) {
   .bottom-navigation {
