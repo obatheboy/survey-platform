@@ -35,8 +35,10 @@
    ============================================ */
 
 .dashboard-main-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: var(--z-header);
   background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 55%, #5b21b6 100%);
   padding: 8px 14px 12px;

@@ -113,6 +113,22 @@ export default function Dashboard() {
   const [pendingWithdrawals, setPendingWithdrawals] = useState({});
   const [highlightPlan, setHighlightPlan] = useState(null);
   const [fullScreenNotification, setFullScreenNotification] = useState(null);
+  const headerRef = useRef(null);
+  const [headerHeight, setHeaderHeight] = useState(0);
+
+  useEffect(() => {
+    const measure = () => {
+      if (headerRef.current) setHeaderHeight(headerRef.current.offsetHeight);
+    };
+    measure();
+    window.addEventListener('resize', measure);
+    const ro = new ResizeObserver(measure);
+    if (headerRef.current) ro.observe(headerRef.current);
+    return () => {
+      window.removeEventListener('resize', measure);
+      ro.disconnect();
+    };
+  }, []);
 
   /* =========================
      GAMIFICATION STATE
@@ -874,7 +890,7 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
       )}
 
       {/* MAIN MENU HEADER */}
-      <header className="dashboard-main-header">
+      <header className="dashboard-main-header" ref={headerRef}>
         <div className="header-title-container">
           <button className="menu-btn" onClick={() => setMenuOpen(true)} style={{ flex: '0 0 auto' }}>
             <span className="menu-icon">☰</span>
@@ -1048,6 +1064,9 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
           Hello, {user?.full_name?.split(' ')[0] || 'Earner'}! 👋 Let's make money today!
         </p>
       </header>
+
+      {/* Spacer to offset fixed header */}
+      <div style={{ height: headerHeight }} aria-hidden="true" />
 
       {/* MAIN MENU DRAWER */}
       <MainMenuDrawer 
