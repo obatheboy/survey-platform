@@ -1548,15 +1548,15 @@ border: 'none',
             justifyContent: 'center',
             gap: '2px',
             padding: '6px',
-            background: '#7c3aed',
-            color: 'white',
+            background: '#1e293b',
+            color: '#facc15',
             border: 'none',
             borderRadius: '8px',
             cursor: 'pointer'
           }}
         >
           <span className="nav-icon" style={{ fontSize: '20px' }}>📊</span>
-          <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600' }}>Home</span>
+          <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600', color: '#facc15' }}>Home</span>
         </button>
         
         <button
@@ -1570,15 +1570,15 @@ border: 'none',
             justifyContent: 'center',
             gap: '2px',
             padding: '6px',
-            background: '#4f46e5',
-            color: 'white',
+            background: '#1e293b',
+            color: '#facc15',
             border: 'none',
             borderRadius: '8px',
             cursor: 'pointer'
           }}
         >
           <span className="nav-icon" style={{ fontSize: '20px' }}>📝</span>
-          <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600' }}>Surveys</span>
+          <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600', color: '#facc15' }}>Surveys</span>
         </button>
 
          <button
@@ -1590,18 +1590,18 @@ border: 'none',
              flexDirection: 'column',
              alignItems: 'center',
              justifyContent: 'center',
-             gap: '2px',
-             padding: '6px',
-             background: 'linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%)',
-             color: 'white',
-             border: 'none',
-             borderRadius: '8px',
-             cursor: 'pointer'
-           }}
-         >
-           <span className="nav-icon" style={{ fontSize: '20px' }}>👥</span>
-           <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600' }}>Affiliate</span>
-         </button>
+              gap: '2px',
+              padding: '6px',
+              background: '#1e293b',
+              color: '#facc15',
+              border: 'none',
+              borderRadius: '8px',
+              cursor: 'pointer'
+            }}
+          >
+            <span className="nav-icon" style={{ fontSize: '20px' }}>👥</span>
+            <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600', color: '#facc15' }}>Affiliate</span>
+          </button>
 
          {user?.all_plans_completed && (
            <button
@@ -1622,8 +1622,8 @@ border: 'none',
                cursor: 'pointer'
              }}
            >
-            <span className="nav-icon" style={{ fontSize: '20px' }}>💸</span>
-            <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600' }}>Withdraw</span>
+<span className="nav-icon" style={{ fontSize: '20px' }}>💸</span>
+             <span className="nav-label" style={{ fontSize: '9px', fontWeight: '600', color: '#ffffff' }}>Withdraw</span>
           </button>
          )}
       </div>
