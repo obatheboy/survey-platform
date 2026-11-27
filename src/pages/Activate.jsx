@@ -19,15 +19,15 @@ const PLAN_CONFIG = {
     label: "Welcome Bonus",
     total: 1200,
     activationFee: 100,
-    color: "#06b6d4",
-    glow: "rgba(6, 182, 212, 0.2)"
+    color: "#4f46e5",
+    glow: "rgba(79, 70, 229, 0.2)"
   },
   REGULAR: {
     label: "REGULAR SURVEYS",
     total: 1500,
     activationFee: 100,
-    color: "#06b6d4",
-    glow: "rgba(6, 182, 212, 0.2)"
+    color: "#4f46e5",
+    glow: "rgba(79, 70, 229, 0.2)"
   },
   VIP: {
     label: "VIP SURVEY",
@@ -93,7 +93,7 @@ const styles = {
   },
   page: {
     minHeight: "100vh",
-    background: "#1a1128",
+    background: "#1e293b",
     display: "flex",
     flexDirection: "column",
     alignItems: "center",
@@ -105,11 +105,11 @@ const styles = {
   card: {
     maxWidth: "100%",
     width: "100%",
-    background: "#0f0a1a",
+    background: "#0f172a",
     padding: "16px 14px",
     borderRadius: "16px",
     color: "#ffffff",
-    border: "1px solid #251a3a",
+    border: "1px solid #334155",
     boxShadow: "0 4px 12px rgba(0, 0, 0, 0.3)",
   },
   caption: {
@@ -123,7 +123,7 @@ const styles = {
     marginTop: "12px",
     padding: "12px",
     borderRadius: "10px",
-    background: "rgba(6, 182, 212, 0.1)",
+    background: "rgba(79, 70, 229, 0.1)",
     color: "var(--regular-color)",
     fontWeight: 700,
     border: "1px solid var(--regular-color)",
@@ -639,7 +639,7 @@ setPaynectaSubmitting(true);
           padding: '24px',
           boxShadow: '0 10px 40px rgba(0,0,0,0.1)'
         }}>
-<h2 style={{ textAlign: 'center', marginBottom: '8px', color: '#1a1128' }}>
+<h2 style={{ textAlign: 'center', marginBottom: '8px', color: '#1e293b' }}>
              🚀 Start Your Plan
            </h2>
            <p style={{ textAlign: 'center', marginBottom: '24px', color: '#7a7599' }}>
@@ -661,7 +661,7 @@ setPaynectaSubmitting(true);
                     padding: '16px 20px',
                     border: 'none',
                     borderRadius: '12px',
-                    background: 'linear-gradient(135deg, #06b6d4, #0891b2)',
+                    background: 'linear-gradient(135deg, #4f46e5, #4338ca)',
                     color: 'white',
                     cursor: 'pointer',
                     opacity: 1,
@@ -713,11 +713,11 @@ setPaynectaSubmitting(true);
                      border: 'none',
                      borderRadius: '12px',
                      background: isActivated || planPaid
-                       ? 'rgba(6, 182, 212, 0.1)' 
+                       ? 'rgba(79, 70, 229, 0.1)' 
                        : isCompleted 
                          ? `linear-gradient(135deg, ${config.color}, ${config.color}dd)`
                          : 'rgba(122, 117, 153, 0.1)',
-                     color: isActivated || planPaid ? '#06b6d4' : isCompleted ? 'white' : '#7a7599',
+                     color: isActivated || planPaid ? '#4f46e5' : isCompleted ? 'white' : '#7a7599',
                      cursor: isCompleted ? 'pointer' : 'not-allowed',
                      opacity: isCompleted ? 1 : 0.6,
                      transition: 'all 0.2s',
@@ -763,8 +763,8 @@ setPaynectaSubmitting(true);
           label: "Welcome Bonus", 
           total: user.welcome_bonus || 1200, 
           activationFee: 100, 
-          color: "#06b6d4", 
-          glow: "rgba(6, 182, 212, 0.2)" 
+          color: "#4f46e5", 
+          glow: "rgba(79, 70, 229, 0.2)" 
         }
       : PLAN_CONFIG[planKey] || PLAN_CONFIG.REGULAR;
 
@@ -779,7 +779,7 @@ setPaynectaSubmitting(true);
               ✅
             </div>
 
-            <h2 style={{ color: "#06b6d4", textAlign: "center", fontSize: "20px", fontWeight: 800, marginBottom: "12px" }}>
+            <h2 style={{ color: "#4f46e5", textAlign: "center", fontSize: "20px", fontWeight: 800, marginBottom: "12px" }}>
               PAYMENT SUBMITTED
             </h2>
 
@@ -821,16 +821,16 @@ setPaynectaSubmitting(true);
       {showPaymentSuccess && paymentSuccessData && (
         <div style={{
           ...styles.overlay,
-          background: "linear-gradient(135deg, #0f0a1a 0%, #1a1128 100%)",
+          background: "linear-gradient(135deg, #0f172a 0%, #1e293b 100%)",
           animation: "fadeIn 0.3s ease-out"
         }}>
           <div style={{
             ...styles.overlayCard,
             maxWidth: "450px",
             padding: "32px 24px",
-            background: "linear-gradient(145deg, #1a1128, #0f0a1a)",
-            border: "2px solid #06b6d4",
-            boxShadow: "0 0 40px rgba(6, 182, 212, 0.4), 0 0 80px rgba(6, 182, 212, 0.2)"
+            background: "linear-gradient(145deg, #1e293b, #0f172a)",
+            border: "2px solid #4f46e5",
+            boxShadow: "0 0 40px rgba(79, 70, 229, 0.4), 0 0 80px rgba(79, 70, 229, 0.2)"
           }}>
             <div style={{ 
               fontSize: "64px", 
@@ -841,22 +841,22 @@ setPaynectaSubmitting(true);
             </div>
 
             <h2 style={{ 
-              color: "#06b6d4", 
+              color: "#4f46e5", 
               textAlign: "center", 
               fontSize: "26px", 
               fontWeight: 900, 
               marginBottom: "16px",
-              textShadow: "0 0 10px rgba(6, 182, 212, 0.5)"
+              textShadow: "0 0 10px rgba(79, 70, 229, 0.5)"
             }}>
               PAYMENT SUBMITTED!
             </h2>
 
             <div style={{
-              background: "rgba(6, 182, 212, 0.15)",
+              background: "rgba(79, 70, 229, 0.15)",
               borderRadius: "16px",
               padding: "16px 20px",
               marginBottom: "20px",
-              border: "1px solid rgba(6, 182, 212, 0.3)"
+              border: "1px solid rgba(79, 70, 229, 0.3)"
             }}>
               <p style={{ 
                 fontWeight: 800, 
@@ -908,7 +908,7 @@ setPaynectaSubmitting(true);
               </div>
             ) : (
               <div style={{
-                background: "linear-gradient(135deg, #251a3a, #1a1128)",
+                background: "linear-gradient(135deg, #334155, #1e293b)",
                 borderRadius: "12px",
                 padding: "16px",
                 marginBottom: "20px",
@@ -986,8 +986,8 @@ setPaynectaSubmitting(true);
             marginBottom: "16px",
             padding: "16px 12px",
             borderRadius: "14px",
-            background: "#1a1128",
-            border: "1px solid #251a3a",
+            background: "#1e293b",
+            border: "1px solid #334155",
             textAlign: "center"
           }}>
             <div style={{ fontSize: "18px", fontWeight: 800, color: "#ffffff", marginBottom: "8px", textShadow: "0 2px 4px rgba(0,0,0,0.3)" }}>
@@ -998,14 +998,14 @@ setPaynectaSubmitting(true);
               You have earned
             </div>
 
-            <div style={{ fontSize: "38px", fontWeight: 900, color: "#06b6d4", lineHeight: "1.2", marginBottom: "10px", textShadow: "0 4px 12px rgba(6, 182, 212, 0.5)" }}>
+            <div style={{ fontSize: "38px", fontWeight: 900, color: "#4f46e5", lineHeight: "1.2", marginBottom: "10px", textShadow: "0 4px 12px rgba(79, 70, 229, 0.5)" }}>
               KES {plan.total}
             </div>
 
             <div style={{
               fontSize: "15px !important",
               fontWeight: "700 !important",
-              color: "#1a1128 !important",
+              color: "#1e293b !important",
               background: "#fef3c7 !important",
               padding: "12px 24px !important",
               borderRadius: "40px !important",
@@ -1047,7 +1047,7 @@ setPaynectaSubmitting(true);
           <>
           {/* MEGAPAY STK PUSH - NEW PAYMENT OPTION */}
           <div style={{
-            background: "linear-gradient(135deg, #0c4a6e 0%, #5b21b6 50%, #7c3aed 100%)",
+            background: "linear-gradient(135deg, #4338ca 0%, #5b21b6 50%, #7c3aed 100%)",
             border: "3px solid #a78bfa",
             borderRadius: "20px",
             padding: "20px 18px",
@@ -1077,7 +1077,7 @@ setPaynectaSubmitting(true);
               AUTOMATIC ACTIVATION
             </p>
 
-            <p style={{ color: "#e0f2fe", fontSize: "14px", marginBottom: "16px", fontWeight: 600, lineHeight: 1.5 }}>
+            <p style={{ color: "#e0e7ff", fontSize: "14px", marginBottom: "16px", fontWeight: 600, lineHeight: 1.5 }}>
               📲 Pay directly from your <strong>M-Pesa</strong> — enter your number and tap the button below, then enter your M-Pesa PIN to complete payment instantly
             </p>
 
@@ -1090,13 +1090,13 @@ setPaynectaSubmitting(true);
               backdropFilter: "blur(4px)"
             }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: "13px" }}>
-                <span style={{ color: "#e0f2fe", fontWeight: 600 }}>💰Amount to Pay is:</span>
+                <span style={{ color: "#e0e7ff", fontWeight: 600 }}>💰Amount to Pay is:</span>
                 <span style={{ color: "#ff7a7a", fontWeight: 900, fontSize: "18px", textShadow: "0 2px 4px rgba(0,0,0,0.3)" }}>
                   KES {plan.activationFee}
                 </span>
               </div>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: "13px", marginTop: "4px" }}>
-                <span style={{ color: "#e0f2fe", fontWeight: 600 }}>💵After paying you will Receive:</span>
+                <span style={{ color: "#e0e7ff", fontWeight: 600 }}>💵After paying you will Receive:</span>
                 <span style={{ color: "#4ade80", fontWeight: 900, fontSize: "17px" }}>
                   KES {plan.total}
                 </span>
@@ -1365,7 +1365,7 @@ setPaynectaSubmitting(true);
              style={{
                ...styles.button,
                background: user?.plans_paid?.[planKey] || user?.plans?.[planKey]?.is_activated
-                 ? "#06b6d4"
+                 ? "#4f46e5"
                  : submitting
                  ? "#4b5563"
                  : `linear-gradient(135deg, ${plan.color}, ${plan.color}dd)`,
@@ -1419,7 +1419,7 @@ setPaynectaSubmitting(true);
             padding: "14px",
             borderRadius: "12px",
             background: "rgba(26, 17, 40, 0.95)",
-            border: "1px solid #251a3a",
+            border: "1px solid #334155",
             fontSize: "12px"
           }}>
             <div style={{

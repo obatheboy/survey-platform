@@ -9,8 +9,8 @@ const PLANS = {
     name: "REGULAR SURVEYS", 
     icon: "⭐", 
     total: 1500, 
-    color: "#06b6d4",
-    gradient: "linear-gradient(135deg, #06b6d4, #0891b2)",
+    color: "#4f46e5",
+    gradient: "linear-gradient(135deg, #4f46e5, #4338ca)",
     activationFee: 100,
     earningsLabel: "Total Earnings: KES 1,500"
   },

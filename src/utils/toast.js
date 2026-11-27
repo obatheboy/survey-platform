@@ -6,13 +6,13 @@ const toastConfig = {
     duration: 3000,
     position: 'top-center',
     style: {
-      background: 'linear-gradient(135deg, #06b6d4, #0891b2)',
+      background: 'linear-gradient(135deg, #4f46e5, #4338ca)',
       color: '#fff',
       padding: '16px 20px',
       borderRadius: '16px',
       fontSize: '14px',
       fontWeight: '600',
-      boxShadow: '0 10px 25px -5px rgba(6, 182, 212, 0.4), 0 8px 10px -6px rgba(0, 0, 0, 0.1)',
+      boxShadow: '0 10px 25px -5px rgba(79, 70, 229, 0.4), 0 8px 10px -6px rgba(0, 0, 0, 0.1)',
       border: '1px solid rgba(255, 255, 255, 0.1)',
       backdropFilter: 'blur(10px)',
       maxWidth: '90%',
@@ -20,7 +20,7 @@ const toastConfig = {
     },
     iconTheme: {
       primary: '#fff',
-      secondary: '#06b6d4',
+      secondary: '#4f46e5',
     },
   },
   error: {

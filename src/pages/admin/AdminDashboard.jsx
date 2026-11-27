@@ -78,7 +78,7 @@ export default function AdminDashboard() {
           title="Total Revenue"
           value={`KES ${stats.totalRevenue.toLocaleString()}`}
           icon="💰"
-          color="#06b6d4"
+          color="#4f46e5"
           loading={loading}
         />
         <StatCard
@@ -113,7 +113,7 @@ export default function AdminDashboard() {
           title="Login Fee Approved"
           value={stats.loginFeeApproved.toLocaleString()}
           icon="✅"
-          color="#06b6d4"
+          color="#4f46e5"
           loading={loading}
         />
         <StatCard

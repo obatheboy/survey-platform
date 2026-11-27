@@ -1,6 +1,6 @@
 .affiliate-dashboard {
   min-height: 100vh;
-  background: linear-gradient(180deg, #f3f0ff 0%, #e2e8f0 100%);
+  background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
   padding: 20px;
   padding-bottom: 100px;
 }
@@ -19,13 +19,13 @@
   top: 24px;
   left: 50%;
   transform: translateX(-50%);
-  background: #06b6d4;
+  background: #4f46e5;
   color: white;
   padding: 12px 24px;
   border-radius: 12px;
   font-weight: 700;
   z-index: 1000;
-  box-shadow: 0 10px 25px rgba(6, 182, 212, 0.3);
+  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);
 }
 
 /* Header */
@@ -57,7 +57,7 @@
 }
 
 .affiliate-header .withdraw-btn {
-  background: linear-gradient(135deg, #06b6d4, #0891b2);
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
   border: none;
   padding: 10px 16px;
   border-radius: 8px;
@@ -68,11 +68,11 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  box-shadow: 0 2px 8px rgba(6, 182, 212, 0.3);
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.3);
 }
 
 .affiliate-header h1 {
-  color: #1a1128;
+  color: #1e293b;
   font-size: 22px;
   margin-bottom: 6px;
 }
@@ -101,7 +101,7 @@
 }
 
 .affiliate-stat-card.earnings {
-  background: linear-gradient(135deg, #06b6d4, #0891b2);
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
   color: white;
 }
 
@@ -146,7 +146,7 @@
 }
 
 .affiliate-referral-section h2 {
-  color: #1a1128;
+  color: #1e293b;
   font-size: 20px;
   margin-bottom: 16px;
 }
@@ -163,7 +163,7 @@
   border: 2px solid #e2e8f0;
   border-radius: 12px;
   font-size: 14px;
-  background: #f3f0ff;
+  background: #f1f5f9;
   color: #7a7599;
 }
 
@@ -179,7 +179,7 @@
 }
 
 .copy-btn.copied {
-  background: #06b6d4;
+  background: #4f46e5;
 }
 
 .referral-code-display {
@@ -209,7 +209,7 @@
 }
 
 .share-btn.whatsapp {
-  background: #25d366;
+  background: #4f46e5;
   color: white;
 }
 
@@ -223,7 +223,7 @@
 }
 
 .affiliate-how-it-works h2 {
-  color: #1a1128;
+  color: #1e293b;
   font-size: 20px;
   margin-bottom: 20px;
 }
@@ -254,7 +254,7 @@
 }
 
 .step-content h4 {
-  color: #1a1128;
+  color: #1e293b;
   margin: 0 0 4px;
   font-size: 16px;
 }
@@ -274,7 +274,7 @@
 }
 
 .affiliate-referrals-list h2 {
-  color: #1a1128;
+  color: #1e293b;
   font-size: 20px;
   margin-bottom: 16px;
 }
@@ -289,7 +289,7 @@
   display: grid;
   grid-template-columns: 1.5fr 1.5fr 1fr 1fr;
   padding: 12px;
-  background: #f3f0ff;
+  background: #f1f5f9;
   border-radius: 8px;
   font-weight: 700;
   color: #7a7599;
@@ -303,7 +303,7 @@
   border-bottom: 1px solid #e2e8f0;
   align-items: center;
   font-size: 14px;
-  color: #1a1128;
+  color: #1e293b;
 }
 
 .table-row .status {
@@ -311,7 +311,7 @@
 }
 
 .table-row .status.active {
-  color: #06b6d4;
+  color: #4f46e5;
 }
 
 .table-row .status.inactive {
@@ -333,7 +333,7 @@
 }
 
 .no-referrals h3 {
-  color: #1a1128;
+  color: #1e293b;
   margin-bottom: 8px;
 }
 

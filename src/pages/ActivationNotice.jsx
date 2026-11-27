@@ -11,7 +11,7 @@ const PLAN_CONFIG = {
   REGULAR: {
     label: "REGULAR SURVEYS",
     activationFee: 100,
-    color: "#06b6d4",
+    color: "#4f46e5",
     icon: "⭐",
     total: 1500,
   },

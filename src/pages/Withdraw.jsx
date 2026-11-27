@@ -286,7 +286,7 @@ export default function Withdraw() {
                         window.open("https://whatsapp.com/channel/0029VbEMNusCXC3NgA2yTE1c", "_blank");
                       }}
                       style={{
-                        background: '#25D366',
+                        background: '#4f46e5',
                         color: 'white',
                         border: 'none',
                         borderRadius: 8,
@@ -326,7 +326,7 @@ export default function Withdraw() {
 const styles = {
   page: {
     minHeight: "100vh",
-    background: "#f3f0ff",
+    background: "#f1f5f9",
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
@@ -347,7 +347,7 @@ const styles = {
   title: {
     textAlign: "center",
     marginBottom: 24,
-    color: "#0f0a1a",
+    color: "#0f172a",
     fontSize: 24,
     fontWeight: 800,
     letterSpacing: "-0.5px",
@@ -396,7 +396,7 @@ const styles = {
     fontWeight: 700,
     marginBottom: 8,
     display: "block",
-    color: "#251a3a",
+    color: "#334155",
   },
 
   input: {
@@ -409,8 +409,8 @@ const styles = {
     fontWeight: 500,
     boxSizing: "border-box",
     transition: "all 0.2s ease",
-    background: "#f3f0ff",
-    color: "#0f0a1a",
+    background: "#f1f5f9",
+    color: "#0f172a",
   },
 
   helperText: {
@@ -441,14 +441,14 @@ const styles = {
 
   successBox: {
     padding: 24,
-    background: "#f3f0ff",
+    background: "#f1f5f9",
     borderRadius: 20,
     border: "1px solid #e2e8f0",
   },
 
   successTitle: {
     textAlign: "center",
-    color: "#0f0a1a",
+    color: "#0f172a",
     marginTop: 0,
     marginBottom: 12,
     fontSize: 20,
@@ -504,14 +504,14 @@ const styles = {
 
   progressFill: {
     height: "100%",
-    background: "linear-gradient(90deg, #06b6d4, #0891b2)",
+    background: "linear-gradient(90deg, #4f46e5, #4338ca)",
     transition: "width 0.4s ease",
   },
 
   shareInstruction: {
     fontSize: 14,
     fontWeight: 700,
-    color: "#251a3a",
+    color: "#334155",
     textAlign: "center",
     marginBottom: 12,
     marginTop: 0,
@@ -528,7 +528,7 @@ const styles = {
     padding: 12,
     borderRadius: 12,
     border: "none",
-    background: "#25D366",
+    background: "#4f46e5",
     color: "#fff",
     fontWeight: 700,
     cursor: "pointer",
@@ -577,7 +577,7 @@ const styles = {
     borderRadius: 12,
     padding: 12,
     marginBottom: 16,
-    border: "1px solid #06b6d4",
+    border: "1px solid #4f46e5",
   },
 
   completedText: {
@@ -593,7 +593,7 @@ const styles = {
     justifyContent: "space-between",
     alignItems: "center",
     padding: 16,
-    background: "#f3f0ff",
+    background: "#f1f5f9",
     borderRadius: 14,
     border: "1px solid #f1f5f9",
     marginTop: 16,

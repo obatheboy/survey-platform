@@ -4,7 +4,7 @@ import { useNavigate, useLocation } from "react-router-dom";
 import "./WithdrawSuccess.css";
 
 const PLANS = {
-  REGULAR: { name: "REGULAR SURVEYS", color: "#06b6d4", icon: "⭐", gradient: "linear-gradient(135deg, #06b6d4, #0891b2)" },
+  REGULAR: { name: "REGULAR SURVEYS", color: "#4f46e5", icon: "⭐", gradient: "linear-gradient(135deg, #4f46e5, #4338ca)" },
   VIP: { name: "VIP SURVEY", color: "#7c3aed", icon: "💎", gradient: "linear-gradient(135deg, #7c3aed, #4f46e5)" },
   VVIP: { name: "VVIP SURVEYS", color: "#ff6b6b", icon: "👑", gradient: "linear-gradient(135deg, #ff6b6b, #d97706)" },
 };
@@ -105,7 +105,7 @@ export default function WithdrawSuccess() {
           <span 
             className="status-badge" 
             style={{ 
-              background: withdrawal.status === "APPROVED" ? "#06b6d4" : 
+              background: withdrawal.status === "APPROVED" ? "#4f46e5" : 
                          withdrawal.status === "REJECTED" ? "#ff6b6b" : "#ff6b6b"
             }}
           >
@@ -144,7 +144,7 @@ export default function WithdrawSuccess() {
         <div style={{
           marginTop: '16px',
           padding: '12px',
-          background: 'linear-gradient(135deg, #e0f2fe 0%, #ede9fe 100%)',
+          background: 'linear-gradient(135deg, #e0e7ff 0%, #ede9fe 100%)',
           borderRadius: '8px',
           border: '1px solid #7c3aed'
         }}>

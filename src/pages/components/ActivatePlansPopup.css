@@ -33,7 +33,7 @@
   z-index: 0;
   border-radius: inherit;
   padding: 2px;
-  background: linear-gradient(135deg, #22d3ee 0%, #7c3aed 45%, #ff6b6b 100%);
+  background: linear-gradient(135deg, #6366f1 0%, #7c3aed 45%, #f59e0b 100%);
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
@@ -74,7 +74,7 @@
 }
 
 .activate-close:focus-visible {
-  outline: 2px solid #22d3ee;
+  outline: 2px solid #6366f1;
   outline-offset: 2px;
 }
 
@@ -231,7 +231,7 @@
   margin: 0 var(--space-5) var(--space-6);
   border: none;
   border-radius: var(--radius-xl);
-  background: linear-gradient(135deg, #22d3ee 0%, #0891b2 35%, #10b981 65%, #7c3aed 100%);
+  background: linear-gradient(135deg, #6366f1 0%, #4338ca 35%, #10b981 65%, #7c3aed 100%);
   color: white;
   font-size: var(--font-size-sm);
   font-weight: var(--font-bold);
@@ -253,7 +253,7 @@
 }
 
 .activate-btn:focus-visible {
-  outline: 2px solid #22d3ee;
+  outline: 2px solid #6366f1;
   outline-offset: 2px;
 }
 

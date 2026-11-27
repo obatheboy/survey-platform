@@ -118,7 +118,7 @@ export default function Testimonials({ variant = 'carousel' }) {
                 <div className="user-info">
                   <h4>
                     {testimonial.name}
-                    {testimonial.verified && <span className="verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="#06b6d4"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="white" strokeWidth="2"></polyline></svg></span>}
+                    {testimonial.verified && <span className="verified"><svg width="14" height="14" viewBox="0 0 24 24" fill="#4f46e5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="white" strokeWidth="2"></polyline></svg></span>}
                   </h4>
                   <p className="location">{testimonial.location}</p>
                 </div>
@@ -155,7 +155,7 @@ export default function Testimonials({ variant = 'carousel' }) {
             <div className="user-details">
               <h3>
                 {currentTestimonial.name}
-                {currentTestimonial.verified && <span className="verified"><svg width="16" height="16" viewBox="0 0 24 24" fill="#06b6d4"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="white" strokeWidth="2"></polyline></svg></span>}
+                {currentTestimonial.verified && <span className="verified"><svg width="16" height="16" viewBox="0 0 24 24" fill="#4f46e5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="white" strokeWidth="2"></polyline></svg></span>}
               </h3>
               <p className="location">{currentTestimonial.location}</p>
             </div>

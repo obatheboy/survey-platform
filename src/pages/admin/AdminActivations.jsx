@@ -225,7 +225,7 @@ export default function AdminActivations() {
                       </strong>
                     </td>
                     <td>
-                      <strong style={{ color: "#06b6d4", fontSize: "16px" }}>
+                      <strong style={{ color: "#4f46e5", fontSize: "16px" }}>
                         {Number(p.amount || 0).toLocaleString()}
                       </strong>
                     </td>
@@ -234,7 +234,7 @@ export default function AdminActivations() {
                         padding: "4px 8px",
                         borderRadius: "4px",
                         background: p.plan === "VIP" ? "#7c3aed" : 
-                                   p.plan === "VVIP" ? "#ff6b6b" : "#06b6d4",
+                                   p.plan === "VVIP" ? "#ff6b6b" : "#4f46e5",
                         color: "white",
                         fontSize: "12px",
                         fontWeight: "bold"

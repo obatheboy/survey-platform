@@ -274,9 +274,9 @@
 }
 
 .mark-all-btn {
-  background: rgba(6, 182, 212, 0.1);
-  border-color: rgba(6, 182, 212, 0.2);
-  color: #06b6d4;
+  background: rgba(79, 70, 229, 0.1);
+  border-color: rgba(79, 70, 229, 0.2);
+  color: #4f46e5;
 }
 
 .clear-btn {
@@ -442,9 +442,9 @@
 }
 
 .mark-btn:hover {
-  background: rgba(6, 182, 212, 0.1);
-  color: #06b6d4;
-  border-color: rgba(6, 182, 212, 0.2);
+  background: rgba(79, 70, 229, 0.1);
+  color: #4f46e5;
+  border-color: rgba(79, 70, 229, 0.2);
 }
 
 .delete-btn:hover {
@@ -659,9 +659,9 @@
   
   /* Buttons keep their colors */
   .mark-all-btn {
-    background: rgba(6, 182, 212, 0.15);
-    border-color: rgba(6, 182, 212, 0.3);
-    color: #06b6d4;
+    background: rgba(79, 70, 229, 0.15);
+    border-color: rgba(79, 70, 229, 0.3);
+    color: #4f46e5;
   }
   
   .clear-btn {

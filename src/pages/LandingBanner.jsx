@@ -143,7 +143,7 @@ export default function LandingBanner() {
 
         @keyframes pulse-glow {
           0%, 100% { box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4); }
-          50% { box-shadow: 0 12px 48px rgba(6, 182, 212, 0.6); }
+          50% { box-shadow: 0 12px 48px rgba(79, 70, 229, 0.6); }
         }
 
         @keyframes shimmer {
@@ -191,7 +191,7 @@ const styles = {
     width: "250px",
     height: "250px",
     borderRadius: "50%",
-    background: "radial-gradient(circle, rgba(6, 182, 212, 0.25) 0%, transparent 70%)",
+    background: "radial-gradient(circle, rgba(79, 70, 229, 0.25) 0%, transparent 70%)",
     animation: "float-orb 10s ease-in-out infinite reverse",
     pointerEvents: "none",
   },
@@ -235,7 +235,7 @@ const styles = {
     fontSize: "14px",
   },
   trustBadgeText: {
-    background: "linear-gradient(90deg, #c4b5fd, #67e8f9)",
+    background: "linear-gradient(90deg, #c4b5fd, #818cf8)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     backgroundClip: "text",
@@ -244,7 +244,7 @@ const styles = {
     display: "inline-flex",
     alignItems: "center",
     gap: "8px",
-    background: "linear-gradient(135deg, rgba(124, 58, 237, 0.25) 0%, rgba(6, 182, 212, 0.25) 100%)",
+    background: "linear-gradient(135deg, rgba(124, 58, 237, 0.25) 0%, rgba(79, 70, 229, 0.25) 100%)",
     border: "1px solid rgba(124, 58, 237, 0.4)",
     padding: "10px 22px",
     borderRadius: "30px",
@@ -270,7 +270,7 @@ const styles = {
     display: "inline-flex",
     alignItems: "center",
     gap: "10px",
-    background: "linear-gradient(135deg, rgba(124, 58, 237, 0.3) 0%, rgba(6, 182, 212, 0.3) 100%)",
+    background: "linear-gradient(135deg, rgba(124, 58, 237, 0.3) 0%, rgba(79, 70, 229, 0.3) 100%)",
     border: "1px solid rgba(124, 58, 237, 0.5)",
     padding: "14px 28px",
     borderRadius: "30px",
@@ -303,7 +303,7 @@ const styles = {
     letterSpacing: "-1px",
   },
   headlineAccent: {
-    background: "linear-gradient(90deg, #06b6d4, #7c3aed)",
+    background: "linear-gradient(90deg, #4f46e5, #7c3aed)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     backgroundClip: "text",
@@ -386,7 +386,7 @@ const styles = {
     textShadow: "0 1px 3px rgba(0,0,0,0.2)",
   },
   ctaButton: {
-    background: "linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%)",
+    background: "linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%)",
     color: "#fff",
     border: "none",
     borderRadius: "20px",

@@ -1,11 +1,11 @@
 import { useNavigate, useLocation } from 'react-router-dom';
 
-const TEAL = '#0d9488';
-const TEAL_LIGHT = '#14b8a6';
-const TEAL_BG = 'rgba(13, 148, 136, 0.2)';
-const TEAL_BG_ACTIVE = 'rgba(13, 148, 136, 0.35)';
-const TEAL_SHADOW = 'rgba(13, 148, 136, 0.5)';
-const YELLOW = '#facc15';
+const INDIGO = '#4f46e5';
+const INDIGO_LIGHT = '#6366f1';
+const INDIGO_BG = 'rgba(79, 70, 229, 0.12)';
+const INDIGO_BG_ACTIVE = 'rgba(79, 70, 229, 0.2)';
+const INDIGO_SHADOW = 'rgba(79, 70, 229, 0.4)';
+const YELLOW = '#f59e0b';
 
 const NAV_ITEMS = [
   {
@@ -171,19 +171,19 @@ export default function BottomNavigation({ user }) {
     alignItems: 'center',
     justifyContent: 'center',
     gap: '3px',
-    background: active ? TEAL_BG_ACTIVE : 'rgba(255, 255, 255, 0.6)',
-    border: active ? `2px solid ${TEAL}` : 'none',
+    background: active ? INDIGO_BG_ACTIVE : 'rgba(255, 255, 255, 0.6)',
+    border: active ? `2px solid ${INDIGO}` : 'none',
     borderRadius: '16px',
     cursor: 'pointer',
     padding: '8px 4px',
     position: 'relative',
-    color: isYellow ? YELLOW : (active ? '#0d9488' : '#6b7280'),
+    color: isYellow ? YELLOW : (active ? '#4f46e5' : '#6b7280'),
     transition: 'all 0.2s ease',
     minHeight: '64px',
     WebkitTapHighlightColor: 'transparent',
     fontWeight: 800,
     textDecoration: 'none',
-    boxShadow: active ? `0 4px 12px ${TEAL_SHADOW}` : 'none',
+    boxShadow: active ? `0 4px 12px ${INDIGO_SHADOW}` : 'none',
   });
 
   const getTopBarStyle = (active, isYellow) => ({
@@ -194,7 +194,7 @@ export default function BottomNavigation({ user }) {
     transform: 'translateX(-50%)',
     width: active ? '100%' : '0',
     height: '3px',
-    background: isYellow ? `linear-gradient(90deg, #fde047, ${YELLOW})` : `linear-gradient(90deg, ${TEAL_LIGHT}, ${TEAL})`,
+    background: isYellow ? `linear-gradient(90deg, #fde047, ${YELLOW})` : `linear-gradient(90deg, ${INDIGO_LIGHT}, ${INDIGO})`,
     borderRadius: '0 0 9999px 9999px',
     transition: 'width 0.3s ease',
   });
@@ -206,7 +206,7 @@ export default function BottomNavigation({ user }) {
     transform: 'translateX(-50%)',
     width: '4px',
     height: '4px',
-    background: isYellow ? YELLOW : TEAL,
+    background: isYellow ? YELLOW : INDIGO,
     borderRadius: '50%',
     opacity: active ? 1 : 0,
     transition: 'opacity 0.3s ease',
@@ -221,8 +221,8 @@ export default function BottomNavigation({ user }) {
       background: 'rgba(255, 255, 255, 0.98)',
       backdropFilter: 'blur(20px) saturate(180%)',
       WebkitBackdropFilter: 'blur(20px) saturate(180%)',
-      borderTop: `1px solid ${TEAL_BG}`,
-      boxShadow: `0 -4px 24px ${TEAL_SHADOW}`,
+      borderTop: `1px solid ${INDIGO_BG}`,
+      boxShadow: `0 -4px 24px ${INDIGO_SHADOW}`,
       zIndex: 1000,
       paddingBottom: 'env(safe-area-inset-bottom, 0)',
     }}>
@@ -266,7 +266,7 @@ export default function BottomNavigation({ user }) {
                 textTransform: 'uppercase',
                 letterSpacing: '0.04em',
                 whiteSpace: 'nowrap',
-                color: isYellow ? YELLOW : (active ? '#0d9488' : '#9ca3af'),
+                color: isYellow ? YELLOW : (active ? '#4f46e5' : '#9ca3af'),
               }}>
                 {item.label}
               </span>

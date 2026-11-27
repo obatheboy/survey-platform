@@ -259,7 +259,7 @@ export default function AdminLoginFee() {
         }
         
         .stat-approved {
-          background: linear-gradient(135deg, #06b6d4, #0891b2);
+          background: linear-gradient(135deg, #4f46e5, #4338ca);
         }
         
         .stat-rejected {
@@ -312,7 +312,7 @@ export default function AdminLoginFee() {
         .alert.success {
           background: #f0fdf4;
           color: #166534;
-          border: 1px solid #06b6d4;
+          border: 1px solid #4f46e5;
         }
         
         .alert.error {
@@ -330,7 +330,7 @@ export default function AdminLoginFee() {
         .empty-state .empty-icon {
           width: 64px;
           height: 64px;
-          background: #06b6d4;
+          background: #4f46e5;
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -413,7 +413,7 @@ export default function AdminLoginFee() {
         }
         
         .payments-table .approve-btn {
-          background: #06b6d4;
+          background: #4f46e5;
           color: white;
         }
         
@@ -451,7 +451,7 @@ export default function AdminLoginFee() {
         .payment-amount {
           font-size: 20px;
           font-weight: 800;
-          color: #06b6d4;
+          color: #4f46e5;
         }
         
         .payment-details {
@@ -526,12 +526,12 @@ export default function AdminLoginFee() {
         }
         
         .approve-btn {
-          background: linear-gradient(135deg, #06b6d4, #0891b2);
+          background: linear-gradient(135deg, #4f46e5, #4338ca);
           color: white;
         }
         
         .approve-btn:hover:not(:disabled) {
-          background: linear-gradient(135deg, #0891b2, #15803d);
+          background: linear-gradient(135deg, #4338ca, #15803d);
         }
         
         .reject-btn {

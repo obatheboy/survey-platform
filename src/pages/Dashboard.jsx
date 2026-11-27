@@ -917,7 +917,7 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
                     disabled
                     className="activate-btn-pulse"
                   style={{
-                    background: 'linear-gradient(135deg, #06b6d4 0%, #0891b2 50%, #047857 100%)',
+                    background: 'linear-gradient(135deg, #10b981 0%, #059669 50%, #047857 100%)',
                     border: '2px solid rgba(255,255,255,0.4)',
                     borderRadius: '20px',
                     padding: '6px 14px',
@@ -925,7 +925,7 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
                     fontWeight: '700',
                     fontSize: '11px',
                     cursor: 'default',
-                    boxShadow: '0 4px 16px rgba(6, 182, 212, 0.4), 0 0 24px rgba(5, 150, 105, 0.25)',
+                    boxShadow: '0 4px 16px rgba(79, 70, 229, 0.4), 0 0 24px rgba(5, 150, 105, 0.25)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -1072,10 +1072,10 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
           id="welcome-bonus-card"
           style={{
             background: 'linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%)',
-            border: highlightPlan === "WELCOME_BONUS" ? '2px solid #06b6d4' : '1px solid #5b21b6',
+            border: highlightPlan === "WELCOME_BONUS" ? '2px solid #4f46e5' : '1px solid #5b21b6',
             borderRadius: '12px',
             padding: '0',
-            boxShadow: highlightPlan === "WELCOME_BONUS" ? '0 0 0 4px rgba(6, 182, 212, 0.25), 0 12px 30px rgba(124, 58, 237, 0.18)' : '0 6px 25px rgba(124, 58, 237, 0.3), 0 2px 8px rgba(0, 0, 0, 0.1)',
+            boxShadow: highlightPlan === "WELCOME_BONUS" ? '0 0 0 4px rgba(79, 70, 229, 0.25), 0 12px 30px rgba(124, 58, 237, 0.18)' : '0 6px 25px rgba(124, 58, 237, 0.3), 0 2px 8px rgba(0, 0, 0, 0.1)',
             width: '100%',
             transition: 'transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease',
             boxSizing: 'border-box',
@@ -1233,8 +1233,8 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
                  borderRadius: '8px',
                   padding: '10px',
                   marginBottom: '0',
-                  border: highlightPlan === key ? '2px solid #06b6d4' : '1px solid #7c3aed',
-                  boxShadow: highlightPlan === key ? '0 0 0 4px rgba(6, 182, 212, 0.25), 0 12px 30px rgba(124, 58, 237, 0.18)' : '0 2px 8px rgba(124, 58, 237, 0.08)',
+                  border: highlightPlan === key ? '2px solid #4f46e5' : '1px solid #7c3aed',
+                  boxShadow: highlightPlan === key ? '0 0 0 4px rgba(79, 70, 229, 0.25), 0 12px 30px rgba(124, 58, 237, 0.18)' : '0 2px 8px rgba(124, 58, 237, 0.08)',
                   transform: highlightPlan === key ? 'translateY(-4px)' : undefined,
                   transition: 'transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease'
                }}>
@@ -1356,9 +1356,9 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
                              fontSize: '12px',
                              fontWeight: '800',
                              borderRadius: '6px',
-                             border: 'none',
-                             background: '#06b6d4',
-                             color: 'white',
+border: 'none',
+                              background: '#4f46e5',
+                              color: 'white',
                              cursor: 'pointer'
                            }}
                          >
@@ -1570,7 +1570,7 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
             justifyContent: 'center',
             gap: '2px',
             padding: '6px',
-            background: '#06b6d4',
+            background: '#4f46e5',
             color: 'white',
             border: 'none',
             borderRadius: '8px',
@@ -1695,7 +1695,7 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
               style={{
                 background: 'none',
                 border: 'none',
-                color: '#25D366',
+                color: '#4f46e5',
                 textDecoration: 'underline',
                 cursor: 'pointer',
                 fontSize: '12px',
