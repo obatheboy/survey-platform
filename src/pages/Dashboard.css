@@ -38,10 +38,10 @@
   position: sticky;
   top: 0;
   z-index: var(--z-header);
-  background: linear-gradient(135deg, #1e293b 0%, #0f172a 55%, #312e81 100%);
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 55%, #5b21b6 100%);
   padding: 8px 14px 12px;
   box-shadow: 
-    0 4px 20px rgba(15, 23, 42, 0.35),
+    0 4px 20px rgba(124, 58, 237, 0.35),
     0 1px 3px rgba(0, 0, 0, 0.15),
     inset 0 1px 0 rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(20px);
@@ -1271,7 +1271,7 @@ button:focus-visible {
 }
 
 [data-theme="dark"] .dashboard-main-header {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #312e81 100%);
+  background: linear-gradient(135deg, #5b21b6 0%, #4c1d95 55%, #312e81 100%);
 }
 
 /* Safe area insets for notched devices */

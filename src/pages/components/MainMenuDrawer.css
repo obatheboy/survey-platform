@@ -25,7 +25,7 @@
   height: 100%;
   width: 85vw;
   max-width: 320px;
-  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+  background: linear-gradient(180deg, #7c3aed 0%, #5b21b6 100%);
   z-index: 99999;
   padding: var(--space-5) var(--space-4);
   box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
@@ -317,8 +317,8 @@
 
 /* Dark Mode Enhancements */
 [data-theme="dark"] .drawer-content {
-  background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
-  border-right-color: rgba(51, 65, 85, 0.5);
+  background: linear-gradient(180deg, #5b21b6 0%, #312e81 100%);
+  border-right-color: rgba(167, 139, 250, 0.4);
 }
 
 [data-theme="dark"] .drawer-menu-item {
