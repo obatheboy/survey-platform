@@ -1688,23 +1688,6 @@ border: 'none',
 
 {/* FOOTER */}
 <footer className="dashboard-footer" style={{ textAlign: 'center', padding: '20px', marginTop: '20px', borderTop: '1px solid rgba(255,255,255,0.2)' }}>
-          <p style={{ fontSize: '12px', color: 'rgba(255,255,255,0.8)' }}>
-            Need help? 
-            <button 
-              onClick={() => window.open("https://whatsapp.com/channel/0029VbEMNusCXC3NgA2yTE1c", "_blank")}
-              style={{
-                background: 'none',
-                border: 'none',
-                color: '#4f46e5',
-                textDecoration: 'underline',
-                cursor: 'pointer',
-                fontSize: '12px',
-                margin: '0 5px'
-              }}
-            >
-              Contact Us
-            </button>
-          </p>
           <p className="footer-note" style={{ fontSize: '11px', color: 'rgba(255,255,255,0.6)' }}>© {new Date().getFullYear()} SurveyEarn. All rights reserved.</p>
         </footer>
 
