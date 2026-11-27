@@ -1,11 +1,11 @@
 import { useNavigate, useLocation } from 'react-router-dom';
 
-const INDIGO = '#4f46e5';
-const INDIGO_LIGHT = '#6366f1';
-const INDIGO_BG = 'rgba(79, 70, 229, 0.12)';
-const INDIGO_BG_ACTIVE = 'rgba(79, 70, 229, 0.2)';
-const INDIGO_SHADOW = 'rgba(79, 70, 229, 0.4)';
-const YELLOW = '#f59e0b';
+const INDIGO = '#7c3aed';
+const INDIGO_LIGHT = '#8b5cf6';
+const INDIGO_BG = 'rgba(124, 58, 237, 0.12)';
+const INDIGO_BG_ACTIVE = 'rgba(124, 58, 237, 0.2)';
+const INDIGO_SHADOW = 'rgba(124, 58, 237, 0.4)';
+const YELLOW = '#facc15';
 
 const NAV_ITEMS = [
   {
@@ -171,13 +171,15 @@ export default function BottomNavigation({ user }) {
     alignItems: 'center',
     justifyContent: 'center',
     gap: '3px',
-    background: active ? INDIGO_BG_ACTIVE : 'rgba(255, 255, 255, 0.6)',
-    border: active ? `2px solid ${INDIGO}` : 'none',
+    background: isYellow
+      ? (active ? '#5b21b6' : 'rgba(124, 58, 237, 0.9)')
+      : (active ? INDIGO_BG_ACTIVE : 'rgba(255, 255, 255, 0.6)'),
+    border: active ? `2px solid ${isYellow ? YELLOW : INDIGO}` : 'none',
     borderRadius: '16px',
     cursor: 'pointer',
     padding: '8px 4px',
     position: 'relative',
-    color: isYellow ? YELLOW : (active ? '#4f46e5' : '#6b7280'),
+    color: isYellow ? YELLOW : (active ? '#7c3aed' : '#6b7280'),
     transition: 'all 0.2s ease',
     minHeight: '64px',
     WebkitTapHighlightColor: 'transparent',
@@ -266,7 +268,7 @@ export default function BottomNavigation({ user }) {
                 textTransform: 'uppercase',
                 letterSpacing: '0.04em',
                 whiteSpace: 'nowrap',
-                color: isYellow ? YELLOW : (active ? '#4f46e5' : '#9ca3af'),
+                color: isYellow ? YELLOW : (active ? '#7c3aed' : '#9ca3af'),
               }}>
                 {item.label}
               </span>
