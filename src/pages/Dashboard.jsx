@@ -114,7 +114,7 @@ export default function Dashboard() {
   const [highlightPlan, setHighlightPlan] = useState(null);
   const [fullScreenNotification, setFullScreenNotification] = useState(null);
   const headerRef = useRef(null);
-  const [headerHeight, setHeaderHeight] = useState(0);
+  const [headerHeight, setHeaderHeight] = useState(160);
 
   useEffect(() => {
     const measure = () => {
@@ -723,7 +723,7 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
   }
 
   return (
-    <div className="dashboard" ref={dashboardRef} style={{ paddingBottom: '80px' }}>
+    <div className="dashboard" ref={dashboardRef} style={{ paddingBottom: '80px', paddingTop: headerHeight }}>
       {/* TOAST NOTIFICATION */}
       {toast && <div className="toast-notification">{toast}</div>}
 
@@ -1064,9 +1064,6 @@ const [activatePlansDismissed, setActivatePlansDismissed] = useState(false);
           Hello, {user?.full_name?.split(' ')[0] || 'Earner'}! 👋 Let's make money today!
         </p>
       </header>
-
-      {/* Spacer to offset fixed header */}
-      <div style={{ height: headerHeight }} aria-hidden="true" />
 
       {/* MAIN MENU DRAWER */}
       <MainMenuDrawer 
